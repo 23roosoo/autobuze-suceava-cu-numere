@@ -1,0 +1,3 @@
+{
+  "_comment": "Map THOREB vehicle IDs to verified registration plates. Example: {\"fleet-id-123\":\"SV 00 ABC\"}. Do not guess plates."
+}

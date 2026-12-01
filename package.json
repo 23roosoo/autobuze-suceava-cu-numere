@@ -1,0 +1,12 @@
+{
+  "name": "autobuzesv-vehicle-plates",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Suceava THOREB vehicle dashboard with registration-plate mapping",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
